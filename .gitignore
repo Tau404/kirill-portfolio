@@ -1,0 +1,5 @@
+work/
+evidence/
+outputs/
+*.log
+__pycache__/
